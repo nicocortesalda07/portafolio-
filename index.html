@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portafolio de Nicolas Cortes Aldana, aprendiz de Análisis y Desarrollo de Software.">
+  <title>Nicolas Cortes Aldana | Portafolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tema.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="menu">
+    <a href="#inicio" class="logo">Nicolas Cortes Aldana</a>
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-enlaces">☰ Menú</button>
+    <ul id="menu-enlaces">
+      <li><a href="#proyectos">Proyectos</a></li>
+      <li><a href="#sobre-mi">Sobre mí</a></li>
+      <li><a href="#habilidades">Habilidades</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <header class="hero" id="inicio">
+    <section>
+      <div class="perfil">
+        <div class="perfil-foto"><img src="foto.jpg" alt="Foto de Nicolas Cortes Aldana" onerror="this.parentNode.remove()"></div>
+        <div class="perfil-texto"><strong>Nicolas Cortes Aldana</strong><span>Aprendiz de Análisis y Desarrollo de Software</span></div>
+      </div>
+      <span class="pildora"><span class="punto"></span>Aprendiz ADSO</span>
+      <h1>Hola, soy Nicolas Cortes Aldana. <span class="titulo-grad">Desarrollo web sin límites.</span></h1>
+      <p class="lead">Estoy aprendiendo a crear software y páginas web claras, útiles y bien documentadas. Mira mis proyectos y escríbeme.</p>
+
+      <div class="acciones">
+        <a class="boton" href="#proyectos">Ver proyectos</a>
+        <a class="boton sec" href="#contacto">Contactarme</a>
+      </div>
+
+      <div class="stats">
+        <div><strong data-contar="3">0</strong><span>Proyectos</span></div>
+        <div><strong data-contar="6">0</strong><span>Habilidades</span></div>
+        <div><strong>ADSO</strong><span>Programa</span></div>
+      </div>
+    </section>
+
+    <section class="cluster proyectos-panel" id="proyectos">
+      <div class="proyectos-encabezado">
+        <span class="pildora"><span class="punto"></span>Explora mi trabajo</span>
+        <h2>Mis proyectos</h2>
+        <p>Conoce cada proyecto, pruébalo aquí mismo o ábrelo en una pestaña independiente.</p>
+      </div>
+
+      <div class="proyectos-grid">
+        <article class="tarjeta proyecto-card">
+          <div class="arte arte1"><span class="badge">HTML · CSS · JS</span><b>÷ × − +</b></div>
+          <div class="proyecto-info">
+            <h3>Calculadora sencilla</h3>
+            <p>Realiza operaciones básicas, consulta el resultado y prueba sus funciones interactivas.</p>
+            <div class="proyecto-acciones">
+              <button class="boton btn-preview" type="button" data-preview="../calculadora-sencilla/index.html" data-title="Calculadora sencilla">Vista previa</button>
+              <a class="boton sec" href="../calculadora-sencilla/index.html" target="_blank" rel="noopener">Abrir proyecto ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="tarjeta proyecto-card">
+          <div class="arte arte2"><span class="badge">Matemáticas</span><b>π · r²</b></div>
+          <div class="proyecto-info">
+            <h3>Calculadora de matemáticas</h3>
+            <p>Explora ejercicios y fórmulas matemáticas, introduce datos y calcula resultados.</p>
+            <div class="proyecto-acciones">
+              <button class="boton btn-preview" type="button" data-preview="../calculadora-matematica/index.html" data-title="Calculadora de matemáticas">Vista previa</button>
+              <a class="boton sec" href="../calculadora-matematica/index.html" target="_blank" rel="noopener">Abrir proyecto ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="tarjeta proyecto-card">
+          <div class="arte arte3"><span class="badge">Mi primera web</span><b>&lt;/&gt;</b></div>
+          <div class="proyecto-info">
+            <h3>Mi primera web</h3>
+            <p>Una página para conocer mis primeros pasos con HTML, CSS y JavaScript. ¡Prueba el saludo!</p>
+            <div class="proyecto-acciones">
+              <button class="boton btn-preview" type="button" data-preview="../mi-primera-web/index.html" data-title="Mi primera web">Vista previa</button>
+              <a class="boton sec" href="../mi-primera-web/index.html" target="_blank" rel="noopener">Abrir proyecto ↗</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <div class="modal-preview" id="modal-preview" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="preview-titulo">
+      <div class="preview-contenido">
+        <div class="preview-cabecera">
+          <div>
+            <span class="badge">Vista interactiva</span>
+            <h2 id="preview-titulo">Vista previa del proyecto</h2>
+          </div>
+          <div class="preview-controles">
+            <a id="preview-abrir" class="boton sec" href="#" target="_blank" rel="noopener">Abrir en pestaña ↗</a>
+            <button class="boton cerrar-preview" id="cerrar-preview" type="button" aria-label="Cerrar vista previa">✕</button>
+          </div>
+        </div>
+        <iframe id="preview-frame" title="Vista previa del proyecto seleccionado" loading="lazy"></iframe>
+        <p class="preview-ayuda">Puedes usar los botones y funciones del proyecto dentro de esta ventana. Para verlo completo, usa «Abrir en pestaña».</p>
+      </div>
+    </div>
+  </header>
+
+  <main class="contenido">
+    <section id="sobre-mi" class="bloque sobre revelar">
+      <div class="avatar" data-tilt>
+        <span>&lt;/&gt;</span>
+        <img src="foto.jpg" alt="Foto de Nicolas Cortes Aldana" onerror="this.remove()">
+      </div>
+      <div>
+        <h2>Sobre mí</h2>
+        <p>Soy aprendiz del programa Análisis y Desarrollo de Software (ADSO). Me interesa crear software útil y bien documentado, y estoy fortaleciendo mis bases en desarrollo web y programación.</p>
+      </div>
+    </section>
+
+    <section id="habilidades" class="bloque revelar">
+      <h2>Habilidades</h2>
+      <ul class="chips">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>Git</li>
+        <li>GitHub</li>
+        <li>Lógica de programación</li>
+      </ul>
+    </section>
+
+    <section id="contacto" class="bloque revelar">
+      <h2>Contacto</h2>
+      <div class="contactos">
+        <a class="tarjeta contacto" data-tilt href="mailto:nicocortesalda@gmail.com">
+          <span class="badge">Correo</span>
+          <p>nicocortesalda@gmail.com</p>
+        </a>
+        <a class="tarjeta contacto" data-tilt href="https://github.com/nicocortesalda07" target="_blank" rel="noopener">
+          <span class="badge">GitHub</span>
+          <p>github.com/nicocortesalda07</p>
+        </a>
+        <a class="tarjeta contacto" data-tilt href="https://www.linkedin.com/in/nicol%C3%A1s-cortes-917171416/" target="_blank" rel="noopener">
+          <span class="badge">LinkedIn</span>
+          <p>linkedin.com/in/nicolás-cortes-917171416</p>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Nicolas Cortes Aldana. Hecho con HTML, CSS y JavaScript.</p>
+  </footer>
+
+  <script src="js/efectos.js"></script>
+  <script src="js/portafolio.js"></script>
+</body>
+</html>
